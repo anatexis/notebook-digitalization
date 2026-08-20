@@ -1,0 +1,28 @@
+# Fotos gehören nie ins Repo — Git komprimiert JPEGs nicht deltaweise,
+# jede nachbearbeitete Version bliebe zusätzlich in der Historie liegen.
+# Sicherung läuft über Syncthing (Replikation), nicht über GitHub.
+fotos/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+
+# Zwischenstufen der Verarbeitung
+work/
+out/
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Entwürfe und Pläne bleiben lokal — sie beschreiben Aufbau und Inhalt
+# eines privaten Notizarchivs und gehören nicht in ein öffentliches Repo.
+docs/plans/
